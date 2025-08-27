@@ -141,7 +141,7 @@ struct PitchLinearStripminedThreadMap {
   static TensorCoord initial_offset(int thread_id) {
     return TensorCoord(
       (thread_id % Detail::ShapeVec::kContiguous) * kElementsPerAccess, 
-      thread_id / Detail::ShapeVec::kContiguous);
+      thread_id / Detail::ShapeVec::kContiguous);   // missing kElementsPerAccess?
   }
 };
 
